@@ -1,12 +1,12 @@
 ## ZLE widgets
 
-#### 1. Automatic closing of parentheses and quotation marks.
+#### 1. Automatic closing of parentheses and quotation marks
 
 When you type one of the symbols ** ([{"**, the corresponding closing symbol **)]}" ** will be automatically added.
 
 The ZLE widget backward_kill_char is replaced to handle this behavior.
 
-#### 2. Code insertion :
+#### 2. Code insertion
 
 ** NOTE **: When inserting code, the cursor will always be placed optimally in the inserted code.
 
