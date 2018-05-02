@@ -7,12 +7,12 @@ Copyright : 2016-2018 Charles Daudré-Vignier
 License   : GPLv3
 ```
 
-- [readme](../readme)
+- [readme](readme)
 - [architecture]()
-- [builtin commands](../builtin_commands)
+- [builtin commands](builtin_commands)
 - [login message]()
 - [alias]()
 - [functions]()
 - [ZLE-widgets]() (specific functions)
 - [ztest]() (unittest module for ZSH.)
-- [files tree](../tree)
+- [files tree](tree)
