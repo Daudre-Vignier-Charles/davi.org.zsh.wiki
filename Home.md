@@ -9,7 +9,7 @@ License   : GPLv3
 
 - [readme](../readme)
 - [architecture]()
-- [builtin commands]()
+- [builtin commands](../builtin_commands)
 - [login message]()
 - [alias]()
 - [functions]()
