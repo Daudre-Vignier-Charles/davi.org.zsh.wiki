@@ -49,11 +49,14 @@ Prompt while in Git repository :
 ![ztest](https://user-images.githubusercontent.com/17654421/39536893-3e1fd930-4e38-11e8-8cf5-d0224b6347cb.png)
 
 ## Install
+
 ```
 git clone https://github.com/DaudrVignieCharles/davi.org.zsh.git
 cd davi.org.zsh
 zsh ./init.zsh
 ```
+The git clone is called the development version. This is used to make the changes that can then be sent to production with the `zz.main.propage` function.
+
 Your old ZSH environment will be backed up and can be restored if ZZ was uninstalled.
 
 ## Wiki
