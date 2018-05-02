@@ -4,7 +4,8 @@
 Synopsis :
     zz.main.propage
 Description :
-    Utilise rsync pour synchroniser le dossier .zsh et le fichier .zshrc avec le dépôt Git local.	
+    Use rsync to synchronize the .zsh folder, the .zshrc file,
+    and the .zshenv file with the local Git repository.	
 Arguments :
     None.
 ```
@@ -15,12 +16,12 @@ Arguments :
 Synopsis :
     zz.main.update [-n --no-sync] [-d --dry-run]	
 Description :
-    Met à jour ZZ en utilisant git pull puis synchronise automatiquement
-    en utilisant zz.main.propage.
+    Update ZZ using git pull then sync automatically
+    using zz.main.propage.
 Arguments : 
-    -d --dry-run		Simule la mise à jour.
-    -ns --no-sync		Met le dépôts local à jour sans synchroniser automatiquement
-				avec la production.
+    -d --dry-run		Simulate the update.
+    -ns --no-sync		Update local repository without syncing automatically
+                                with the production.
 ```
 
 - ##### zz.plugin.link
@@ -29,14 +30,14 @@ Arguments :
 Synopsis :
     zz.plugin.link PLUGIN NUM	
 Description :
-    Crée un lien symbolique activant un plugin.
-    Cette fonction est acompagnée d'une autocompletion pour le nom du plugin.		
+    Creates a symbolic link activating a plugin.
+    an autocompletion for the plugin name comes with this function.
 Arguments :
-    PLUGIN			Plugin ZSH
-    NUM				Numéro de priorité à trois chiffres compris entre 000 et 999.
-				Les plugins sont chargés en fonction de ce numéro.
-				Les liens seront chargés par ordre croissant. 000 en premier,
-				999 en dernier.
+    PLUGIN			ZSH Plugin
+    NUM				Three-digit priority number between 000 and 999.
+                                Plugins are loaded according to this number.
+                                The links will be loaded in ascending order. 000 first,
+                                999 last.
 ```
 
 - ##### zz.plugin.unlink
@@ -45,7 +46,7 @@ Arguments :
 Synopsis :
     zz.plugin.unlink LINK	
 Description :
-    Supprime un lien symbolique créé par zz.plugin.link.
-    Cette fonction est acompagnée d'une autocompletion pour le fichier lien.	
+    Removes a symbolic link created by zz.plugin.link.
+    An autocompletion for the link file comes with this function.	
 Arguments :
-    LINK			Fichier lien symbolique.
+    LINK			Symbolic link file.
