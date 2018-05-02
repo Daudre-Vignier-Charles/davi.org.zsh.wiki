@@ -15,4 +15,4 @@ License   : GPLv3
 - [functions]()
 - [ZLE-widgets]() (specific functions)
 - [ztest]() (unittest module for ZSH.)
-- [files tree]()
+- [files tree](../tree)
