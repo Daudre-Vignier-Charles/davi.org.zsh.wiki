@@ -8,9 +8,9 @@
 - [[login message]]
 - [alias]()
 - [functions]()
-- [ZLE-widgets]() (specific functions)
+- [ZLE-widgets]()
   - [[Automatic closing of parentheses and quotation marks|zle_widgets#1-automatic-closing-of-parentheses-and-quotation-marks]].
   - [[Code insertion|zle_widgets#2-code-insertion]]
   - [[Git shortcuts|zle_widgets#3-git-shortcuts]]
-- [ztest]() (unittest module for ZSH.)
+- [ztest]()
 - [files tree](tree)
