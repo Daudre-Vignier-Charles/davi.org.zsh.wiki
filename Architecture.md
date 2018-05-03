@@ -12,7 +12,7 @@ The connection message is a script: `$HOME/.zsh/login_msg.zsh`.
 
 It can be changed easily, without worrying about its loading.
 
-It can be disabled by setting the LOGIN_MSG variable to `false` in the "configuration" section of the zshrc.
+![ico_settings](https://user-images.githubusercontent.com/17654421/39585350-e1ae86c0-4ef4-11e8-8765-761edeceaf95.png)It can be disabled by setting the LOGIN_MSG variable to `false` in the "configuration" section of the zshrc.
 
 ## init files
 
@@ -21,6 +21,8 @@ Each of them is responsible for performing a specific task.
 The user can add init files as long as they respect the specifications that are essential.
 
 #### specifications
+
+![ico_warning](https://user-images.githubusercontent.com/17654421/39585351-e1d9468a-4ef4-11e8-96ee-41571295f7f4.png)
 
 - files **must** start with three digits, the priority number.
 - Any file that does not start with this priority number will not be loaded.
@@ -44,7 +46,10 @@ The init files are there to automate some tasks. For example, the user can creat
 Init files can be disabled very simply: just delete their priority number or extension. This is obviously very useful for debugging.
 
 Add complex features is simple: you must add a new init file that will itself be sourced by the zshrc.
-If the feature you want to add is only to source a large number of files, you can add the folder containing those files to the directory list of the `ZSOURCE_PATH` variable in the zshrc "configuration" section.
+
+![ico_settings](https://user-images.githubusercontent.com/17654421/39585350-e1ae86c0-4ef4-11e8-8765-761edeceaf95.png)If the feature you want to add is only to source a large number of files, you can add the folder containing those files to the directory list of the `ZSOURCE_PATH` variable in the zshrc "configuration" section.
+
+![ico_warning](https://user-images.githubusercontent.com/17654421/39585351-e1d9468a-4ef4-11e8-96ee-41571295f7f4.png)To source a file from the directories of `ZSOURCE_PATH`, the file **must** have the extension **.s.zsh**.
 
 #### init file list
 
