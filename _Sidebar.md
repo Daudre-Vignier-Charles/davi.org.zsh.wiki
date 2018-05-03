@@ -1,4 +1,5 @@
-- [readme](readme)
+- [[readme|readme]]
+- [[credits|credits]]
 - [[architecture|Architecture]]
   - [[zshrc|Architecture#zshrc]]
   - [[login message|Architecture#login-message]]
