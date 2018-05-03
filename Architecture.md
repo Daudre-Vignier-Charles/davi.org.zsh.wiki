@@ -39,6 +39,13 @@ Either the priority number, an underbar, a clear and explicit name and the exten
 
 #### usage
 
+The init files are there to automate some tasks. For example, the user can create an alias or function without worrying about loading that alias or function. It is enough for the user to create the function or the alias in the appropriate folder (`$HOME/.zsh/resources/functions` or `$HOME/.zsh/resources/alias`), the init file `800_sourcer.init.zsh` will automatically source them.
+
+Init files can be disabled very simply: just delete their priority number or extension. This is obviously very useful for debugging.
+
+Add complex features is simple: you must add a new init file that will itself be sourced by the zshrc.
+If the feature you want to add is only to source a large number of files, you can add the folder containing those files to the directory list of the `ZSOURCE_PATH` variable in the zshrc "configuration" section.
+
 #### init file list
 
 [[Go to this page]](init_list)
