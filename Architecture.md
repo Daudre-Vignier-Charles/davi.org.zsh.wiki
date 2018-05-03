@@ -91,8 +91,8 @@ Either the priority number, an underbar, a clear and explicit name and the exten
 
  - 990_prompt.init.zsh
 
->Cleans the ZSH environment. Some global variables and functions are internal to ZZ and are no longer useful once the shell is loaded. They are deleted in this file.
+>Set prompt and prompt options. The prompt is for now a builtin zz and can not be changed. The simplest option to change prompt is to disable the init file by deleting for example its priority number and creating a new init file.
 
  - 995_cleaner.init.zsh
 
->Cleans the ZSH environment, some global variables and functions are internal to ZZ and are no longer useful >once the shell is loaded. They are deleted in this file.
+>Cleans the ZSH environment, some global variables and functions are internal to ZZ and are no longer useful once the shell is loaded. They are deleted in this file.
