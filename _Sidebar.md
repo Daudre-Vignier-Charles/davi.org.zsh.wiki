@@ -1,5 +1,10 @@
 - [readme](readme)
-- [architecture]()
+- [[architecture|Architecture]]
+  - [[zshrc|Architecture#zshrc]]
+  - [[login message|Architecture#]]
+  - [[init files|Architecture#init-files]]
+    - [[specifications|Architecture#specifications]]
+    -  [[usage|Architecture#usage]]
 - [[builtin commands|builtin_commands]]
   - [[zz.main.propage|builtin_commands#zzmainpropage]]
   - [[zz.main.update|builtin_commands#zzmainupdate]]
