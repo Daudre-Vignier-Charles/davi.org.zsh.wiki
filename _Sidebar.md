@@ -5,7 +5,7 @@
   - [[init files|Architecture#init-files]]
     - [[specifications|Architecture#specifications]]
     - [[usage|Architecture#usage]]
-    - [[init files list|init-list]]
+    - [[init files list|init_list]]
 - [[builtin commands|builtin_commands]]
   - [[zz.main.propage|builtin_commands#zzmainpropage]]
   - [[zz.main.update|builtin_commands#zzmainupdate]]
