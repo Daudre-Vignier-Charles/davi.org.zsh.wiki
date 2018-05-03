@@ -20,7 +20,7 @@ The init files sourced by the zshrc are files located in the `$HOME/.zsh/zshrc.d
 Each of them is responsible for performing a specific task.
 The user can add init files as long as they respect the specifications that are essential.
 
-### specifications
+#### specifications
 
 - files **must** start with three digits, the priority number.
 - Any file that does not start with this priority number will not be loaded.
@@ -37,6 +37,8 @@ The name of the script must be of the following form:
 
 Either the priority number, an underbar, a clear and explicit name and the extensions **.init.zsh**.
 
-### init file list
+#### usage
+
+#### init file list
 
 [[Go to this page]](init_list)
