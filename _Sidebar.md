@@ -10,7 +10,6 @@
   - [[zz.main.update|builtin_commands#zzmainupdate]]
   - [[zz.plugin.link|builtin_commands#zzpluginlink]]
   - [[zz.plugin.unlink|builtin_commands#zzpluginunlink]]
-- [[login message]]
 - [alias]()
 - [functions]()
 - [ZLE-widgets]()
