@@ -1,16 +1,18 @@
-- [readme](readme)
+- [[index|home]]
+- [[readme|readme]]
+- [[credits|credits]]
 - [[architecture|Architecture]]
   - [[zshrc|Architecture#zshrc]]
-  - [[login message|Architecture#]]
+  - [[login message|Architecture#login-message]]
   - [[init files|Architecture#init-files]]
     - [[specifications|Architecture#specifications]]
-    -  [[usage|Architecture#usage]]
+    - [[usage|Architecture#usage]]
+    - [[init files list|init_list]]
 - [[builtin commands|builtin_commands]]
   - [[zz.main.propage|builtin_commands#zzmainpropage]]
   - [[zz.main.update|builtin_commands#zzmainupdate]]
   - [[zz.plugin.link|builtin_commands#zzpluginlink]]
   - [[zz.plugin.unlink|builtin_commands#zzpluginunlink]]
-- [[login message]]
 - [alias]()
 - [functions]()
 - [ZLE-widgets]()
