@@ -1,7 +1,7 @@
 - [readme](readme)
 - [[architecture|Architecture]]
   - [[zshrc|Architecture#zshrc]]
-  - [[login message|Architecture#]]
+  - [[login message|Architecture#login-message]]
   - [[init files|Architecture#init-files]]
     - [[specifications|Architecture#specifications]]
     -  [[usage|Architecture#usage]]
