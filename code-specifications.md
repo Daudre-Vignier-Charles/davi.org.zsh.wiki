@@ -1,5 +1,3 @@
-----------------------------------------------------------------------------------------
-
 **Indentation must be 4 spaces.**
   + Why ?
     It's arbitrary, mixing spaces and indentations is never a good thing.
@@ -84,5 +82,3 @@ fi
     Start by reading zshbuiltins and zshmisc.
     Search in the builtins modules, for example, zsh/mathfunc is
     a very useful module, no need of bc/dc.
-
-----------------------------------------------------------------------------------------
