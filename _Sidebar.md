@@ -12,8 +12,6 @@
   - [[zz.main.update|builtin_commands#zzmainupdate]]
   - [[zz.plugin.link|builtin_commands#zzpluginlink]]
   - [[zz.plugin.unlink|builtin_commands#zzpluginunlink]]
-- [alias]()
-- [functions]()
 - [ZLE-widgets]()
   - [[Automatic closing of parentheses and quotation marks|zle_widgets#1-automatic-closing-of-parentheses-and-quotation-marks]].
   - [[Code insertion|zle_widgets#2-code-insertion]]
