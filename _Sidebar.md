@@ -1,5 +1,6 @@
 - [[readme|readme]]
 - [[credits|credits]]
+- [[code specifications|code-specifications]]
 - [[architecture|Architecture]]
   - [[zshrc|Architecture#zshrc]]
   - [[login message|Architecture#login-message]]
