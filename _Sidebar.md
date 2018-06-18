@@ -19,4 +19,3 @@
   - [[Code insertion|zle_widgets#2-code-insertion]]
   - [[Git shortcuts|zle_widgets#3-git-shortcuts]]
 - [ztest]()
-- [files tree](tree)
