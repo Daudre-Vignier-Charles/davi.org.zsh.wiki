@@ -1,4 +1,3 @@
-- [[index|home]]
 - [[readme|readme]]
 - [[credits|credits]]
 - [[architecture|Architecture]]
