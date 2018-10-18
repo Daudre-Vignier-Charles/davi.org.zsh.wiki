@@ -1,6 +1,6 @@
 **Indentation must be 4 spaces.**
   + Why ?
-    It's arbitrary, mixing spaces and indentations is never a good thing.
+    It's arbitrary, mixing spaces, tabulations ans indentation lenght is never a good thing.
 
 ----------------------------------------------------------------------------------------
 
