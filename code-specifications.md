@@ -35,7 +35,7 @@ If you need to declare global variables in a script, do not forget to delete the
 
 ----------------------------------------------------------------------------------------
 
-**Functions can not be local in ZSH. To avoid having unnecessary functions in the gloabal environment, you can delete them at the end of the script.**
+**Functions can not be local in ZSH. To avoid having unnecessary functions in the global environment, you can delete them at the end of the script.**
     
   + Tips:
     Use an "always" block :
