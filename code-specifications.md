@@ -80,7 +80,7 @@ fi
   
   + Why ?
     Because ZSH can replace all these utilities,
-    this avoids calling the fork () system call,
+    this avoids calling the fork() system call,
     the most expensive shell operation.
   
   + Tips:
