@@ -4,6 +4,12 @@
 
 ----------------------------------------------------------------------------------------
 
+**Functions and local variables use camelCase naming specification, global variable use SCREAMING_SNAKE_CASE.**
+  + Why ?
+    Code uniformity is nice.
+
+----------------------------------------------------------------------------------------
+
 **With few exceptions, code must always be in a function.**
   
   + Why ?
